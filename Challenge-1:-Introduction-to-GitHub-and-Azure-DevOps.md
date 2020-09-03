@@ -1,3 +1,5 @@
+https://azuresprintcommon.blob.core.windows.net/content/githubdevops/challenges/teams-based/challenge1/README.html
+
 Challenge 1: Introduction to GitHub and Azure DevOps
 TAA has just handed over access to the existing codebase to you. Your challenge is to plan out the project tasks and load the code into a GitHub repository. DevOps concepts covered:
 
